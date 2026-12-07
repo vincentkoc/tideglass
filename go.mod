@@ -2,7 +2,7 @@ module github.com/vincentkoc/tideglass
 
 go 1.27.0
 
-require github.com/openclaw/crawlkit v0.18.0
+require github.com/openclaw/crawlkit v0.19.0
 
 require (
 	github.com/dustin/go-humanize v1.1.0 // indirect
